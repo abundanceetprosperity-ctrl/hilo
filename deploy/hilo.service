@@ -1,0 +1,15 @@
+[Unit]
+Description=Hilo
+After=network.target
+
+[Service]
+User=hilo
+WorkingDirectory=/opt/hilo
+Environment=PORT=3000 HOST=127.0.0.1 DATA_DIR=/var/lib/hilo COOKIE_SECURE=1
+ExecStart=/usr/bin/node /opt/hilo/server.js
+Restart=always
+NoNewPrivileges=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

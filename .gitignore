@@ -1,0 +1,12 @@
+# Datos y dependencias (no se suben)
+data/
+*.db
+*.db-wal
+*.db-shm
+node_modules/
+# Secretos (nunca subir)
+secret/
+*_vps
+.env
+# Sistema
+.DS_Store

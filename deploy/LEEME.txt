@@ -1,0 +1,5 @@
+Publicar Hilo en la VPS (necesita Node 22.5+ en el servidor):
+1. Copiar server.js, seed.js, package.json y public/ a /opt/hilo
+2. Crear usuario "hilo" y carpeta /var/lib/hilo
+3. Instalar deploy/hilo.service en /etc/systemd/system y arrancarlo
+4. Poner deploy/nginx.conf (con el nombre de host real) y pedir el candado con certbot
